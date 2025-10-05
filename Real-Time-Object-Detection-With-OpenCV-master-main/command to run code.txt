@@ -1,0 +1,8 @@
+& "C:/Users/akash/AppData/Local/Programs/Python/Python312/python.exe" `
+  "d:/Real-Time-Object-Detection-With-OpenCV-master/real_time_object_detection.py" `
+  -p "d:/Real-Time-Object-Detection-With-OpenCV-master/MobileNetSSD_deploy.prototxt.txt" `
+  -m "d:/Real-Time-Object-Detection-With-OpenCV-master/MobileNetSSD_deploy.caffemodel"
+
+
+Run this project : python d:/Real-Time-Object-Detection-With-OpenCV-master/real_time_object_detection.py --prototxt d:/Real-Time-Object-Detection-With-OpenCV-master/MobileNetSSD_deploy.prototxt.txt --model d:/Real-Time-Object-Detection-With-OpenCV-master/MobileNetSSD_deploy.caffemodel
+
